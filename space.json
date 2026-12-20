@@ -1,0 +1,8 @@
+{
+  "description": "MOVIE PLANE, a premium cinematic movie and TV streaming platform with lawful playable films, discovery catalogue, custom player, downloads where permitted, and a personal library.",
+  "entry": "client/dist/index.html",
+  "name": "MOVIE PLANE",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "movie-plane"
+}
